@@ -22,3 +22,4 @@ Pathes:
 - apex/com.android.runtime/bin/linker64
 - apex/com.android.runtime/lib64/bionic/libc.so
 - apex/com.android.runtime/lib64/bionic/libdl.so
+- system/lib64/ld-android.so
