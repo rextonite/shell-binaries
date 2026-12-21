@@ -10,10 +10,18 @@ repository/<br>
 │       └── lib64/<br>
 │           └── bionic/<br>
 │               ├── libc.so<br>
-│               └── libdl.so<br>
+│               |── libdl.so<br>
+|               └── libm.so<br>
 └── system/<br>
     └── lib64/<br>
-        └── ld-android.so<br>
+        |── ld-android.so<br>
+        └── libcrypto.so<br>
+        └── libz.so<br>
+        └── liblog.so<br>
+        └── libprocessgroup.so<br>
+        └── libselinux.so<br>
+        └── libbase.so<br>
+        └── libc++.so<br>
 
 Pathes:
 - bin/sh
@@ -32,8 +40,6 @@ already in:
 - libc.so
 - libdl.so
 - ld-android.so
-
-needed:
 - libcrypto.so
 - libz.so
 - liblog.so
@@ -42,3 +48,6 @@ needed:
 - libm.so
 - libbase.so
 - libc++.so
+
+needed:
+- none
