@@ -15,12 +15,12 @@ repository/<br>
 └── system/<br>
     └── lib64/<br>
         |── ld-android.so<br>
-        └── libcrypto.so<br>
-        └── libz.so<br>
-        └── liblog.so<br>
-        └── libprocessgroup.so<br>
-        └── libselinux.so<br>
-        └── libbase.so<br>
+        |── libcrypto.so<br>
+        |── libz.so<br>
+        |── liblog.so<br>
+        |── libprocessgroup.so<br>
+        |── libselinux.so<br>
+        |── libbase.so<br>
         └── libc++.so<br>
 
 Pathes:
