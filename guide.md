@@ -23,3 +23,22 @@ Pathes:
 - apex/com.android.runtime/lib64/bionic/libc.so
 - apex/com.android.runtime/lib64/bionic/libdl.so
 - system/lib64/ld-android.so
+
+already in:
+- sh
+- toybox
+- toolbox
+- linker64
+- libc.so
+- libdl.so
+- ld-android.so
+
+needed:
+- libcrypto.so
+- libz.so
+- liblog.so
+- libprocessgroup.so
+- libselinux.so
+- libm.so
+- libbase.so
+- libc++.so
